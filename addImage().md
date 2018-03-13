@@ -1,4 +1,3 @@
-
 Syntax
 ===
 ```javascript
@@ -59,7 +58,7 @@ scale
 ---
 * **Type**: Object
 * **Description**: A start and end scale for the image
-* **Default**:  N/A
+* **Default**:  `{ start: 1, end: 1 }`
 * **Example**: `scale: { start: 1, end: 2 }`
 
 opacity
