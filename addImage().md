@@ -72,13 +72,13 @@ opacity
 w
 ---
 * **Type**: Number
-* **Description**: *FOR RECTANGLES ONLY* - The width of the image
+* **Description**: The width of the image
 * **Default**:  `75`
 * **Example**: `w: 100`
 
 h
 ---
 * **Type**: Number
-* **Description**: *FOR RECTANGLES ONLY* - The height of the image
+* **Description**: The height of the image
 * **Default**:  `75`
 * **Example**: `h: 100`
