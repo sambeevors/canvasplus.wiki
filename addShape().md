@@ -23,7 +23,7 @@ Quick Find
 * [shape](#shape)
 * [position](#position)
 * [rotation](#rotation)
- * [scale](#scale)
+* [scale](#scale)
 * [opacity](#opacity)
 * [w](#w)
 * [h](#h)
@@ -64,14 +64,14 @@ scale
 * **Type**: Object
 * **Description**: A start and end scale for the shape
 * **Default**:  `{ start: 1, end: 1 }`
-* **Example**: `rotation: { start: 1, end: 2 }`
+* **Example**: `scale: { start: 1, end: 2 }`
 
 opacity
 ---
 * **Type**: Object
 * **Description**: A start and end opacity for the shape
 * **Default**:  `{ start: 1, end: 1 }`
-* **Example**: `rotation: { start: 0, end: 1 }`
+* **Example**: `opacity: { start: 0, end: 1 }`
 
 w
 ---
