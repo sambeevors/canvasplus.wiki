@@ -30,7 +30,7 @@ size
 ---
 * **Type**: Array
 * **Description**: The width and height of the canvas
-* **Default**: `'[window.innerWidth, window.innerHeight]`
+* **Default**: `[window.innerWidth, window.innerHeight]`
 * **Example**: `{ size: [300, 150] }`
 
 duration
