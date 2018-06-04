@@ -15,13 +15,17 @@ import { EZCanvas, Ease } from 'ezcanvas'
 ```
 ```javascript
 EZCanvas.addCanvas({
-  size: [300, 150],
+  size: [300, 150]
+})
+```
+Next, add an animation to the canvas
+```javascript
+EZCanvas.addAnimation({
   duration: 900,
   easing: Ease.outQuad,
   loop: true
 })
 ```
-
 Then simply add a shape
 
 ```javascript
