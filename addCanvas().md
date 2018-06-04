@@ -2,8 +2,8 @@ Syntax
 ===
 ```javascript
 EZCanvas.addCanvas({
-    el: '#canvas',
-    size: [300, 150]
+  el: '#canvas',
+  size: [300, 150]
 })
 ```
 
