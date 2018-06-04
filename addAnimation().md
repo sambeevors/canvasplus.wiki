@@ -2,9 +2,9 @@ Syntax
 ===
 ```javascript
 EZCanvas.addAnimation({
-    duration: 900,
-    easing: Ease.outQuad,
-    loop: true
+  duration: 900,
+  easing: Ease.outQuad,
+  loop: true
 })
 ```
 
