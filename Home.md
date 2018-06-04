@@ -30,7 +30,7 @@ Then simply add a shape
 
 ```javascript
 EZCanvas.addShape({
-  shape: 'circ'
+  shape: 'circ',
   position: {
     start: [15, 15],
     end: [100, 100]
@@ -43,7 +43,7 @@ You can also add images to the animation in a similar way
 ```javascript
 EZCanvas.addImage({
   src: 'example.jpg',
-  w: 20
+  w: 20,
   h: 75,
   position: {
     start: [25, 50]
